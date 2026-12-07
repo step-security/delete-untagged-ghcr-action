@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "chizkiyahu/delete-untagged-ghcr-action",
+    "synced_tag": "v6.1.1",
+    "synced_commit": "707cf4f1445ec3e3f5c7bfc83a023fb868cd1174",
+    "archived": false
+  }
+}
